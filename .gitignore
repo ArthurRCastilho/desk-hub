@@ -1,0 +1,11 @@
+# Wi-Fi credentials: never commit
+secrets.h
+
+# Build output
+build/
+
+# Old project notes, kept only on this computer
+desk-hub-doc-artifact.md
+
+# macOS
+.DS_Store
