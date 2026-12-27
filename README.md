@@ -9,6 +9,8 @@ Uma central de mesa com menu, feita com um Wemos D1 R1 (ESP8266), uma tela 12864
 
 *Telas do aparelho (jogos de exemplo)*
 
+Quer montar o seu? Siga o [guia de montagem](docs/build-guide.md), do material até o primeiro teste.
+
 ## Ligações
 
 | Peça | Pino | Wemos D1 R1 | GPIO |
@@ -111,5 +113,9 @@ O código do time é o número no endereço da página dele na ESPN. Nomes com a
 ## Pastas
 
 - `desk_hub/`: código do aparelho
-- `docs/`: imagens deste README
+- `docs/`: guia de montagem e imagens
 - `app/`: futuro app em Flutter
+
+## Licença
+
+[MIT](LICENSE). Pode usar, copiar e modificar, mantendo o aviso de autoria.

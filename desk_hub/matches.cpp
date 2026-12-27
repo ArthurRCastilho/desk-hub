@@ -368,8 +368,8 @@ void matchesDraw() {
     drawTitleBar("JOGOS", 0, 0);
     drawCentered(33, "Falta o Wi-Fi");
     lcd.setFont(u8g2_font_5x8_tf);
-    drawCentered(48, "preencha WIFI_NOME e");
-    drawCentered(58, "WIFI_SENHA no codigo");
+    drawCentered(48, "preencha WIFI_NAME e");
+    drawCentered(58, "WIFI_PASSWORD no codigo");
   } else if (!sourceOpen) {
     drawTitleBar("JOGOS", currentSource, NUM_SOURCES);
     lcd.setFont(u8g2_font_helvB12_tf);
